@@ -35,6 +35,23 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## Install (Lambda local dev)
+
+If you open `backend/lambda/app.py` locally, install Lambda dependencies in a local venv:
+
+```bash
+cd backend/lambda
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+`backend/lambda/requirements.txt` includes:
+- `boto3`
+- `urllib3`
+
+If your editor still shows unresolved imports, switch the Python interpreter to this `.venv`.
+
 ## Deploy
 
 You must provide:
